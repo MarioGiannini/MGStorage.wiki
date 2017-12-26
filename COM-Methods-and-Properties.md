@@ -66,7 +66,7 @@ Returns true if the given file exists.  StorageFilename may be a relative or abs
 **Method GetFile(const Storagefilename, DestLocalFilename: String);**<br />
 Gets a file from the back end and copies it to a local file.
 
-**Method PutFile(const Localfilename, DestStorageFilename: String); **<br />
+**Method PutFile(const Localfilename, DestStorageFilename: String);**<br />
 Copies a local file to the back end service.
 
 **Method DeleteFile(const Storagefilename: String);**<br />
