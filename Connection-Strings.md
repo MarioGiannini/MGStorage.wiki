@@ -9,7 +9,7 @@ The azureblob provider gives access to the Azure Cloud blob storage service.  Op
 </table>
 Example:
 'provider=azureblob;accountname=mgstorage;accountkey=2F+Rsfetj8jgkoioljgfuo0765rghkl86yA==;Container=mgdemocontainer'<br>
-<br>
+
 ### Amazon Connections
 The amazons3 provider gives access to the Amazon S3 Cloud blob storage service.  Options are:<br>
 <table><tr><td>Provider</td><td>amazons3</td></tr>
