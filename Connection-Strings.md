@@ -1,15 +1,17 @@
 A connection string property on the COM object is used to identify the back end for the storage and to give it the required connection parameters.  The connection strings have a _provider_ option to identify the back end that should be used.  Each back end has specific connection string properties unique to it, including things like passwords and account keys.
 
 **Azure Connections**
+
 The azureblob provider gives access to the Azure Cloud blob storage service.  Options are:
-Provider = azureblob
-Accountname = Your account name on Azure
+Provider = azureblob<br>
+Accountname = Your account name on Azure<br>
 Accountkey = Your account key on Azure
 container = The desired default container
 Example:
 'provider=azureblob;accountname=mgstorage;accountkey=2F+Rsfetj8jgkoioljgfuo0765rghkl86yA==;Container=mgdemocontainer'
 
 **Amazon Connections**
+
 The amazons3 provider gives access to the Amazon S3 Cloud blob storage service.  Options are:
 Provider = amazons3
 Accountname = Your account name on Amaon
