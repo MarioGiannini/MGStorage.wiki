@@ -10,3 +10,4 @@ MGStorage was created to address an issue where a program that used an older dev
 
 Mario Giannini: http://www.mariogiannini.com
 
+Note: If you're new to Azure or Amazon, they can be intimidating.  I suggest you sign up for trial accounts to give you a chance to play in your own sandbox to get an understanding how they work.
