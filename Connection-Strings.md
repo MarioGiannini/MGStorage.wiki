@@ -29,8 +29,8 @@ Example:
 'provider=ftp;Username=test;Password=password;Server=localhost';<br>
 
 ### File Connections
-File connections allow for local storage on hard drives or shares.  It can be useful in testing code without actually performing updates and transfers against cloud services, but of course can also be used to work with files.
-The ftp provider gives access to basic FTP servers.  Options are:<br>
+File connections allow for local storage on hard drives or shares.  It can be useful in testing code without actually performing updates and transfers against cloud services (which gets expensive), but of course can also be used to work with files.
+Options are:<br>
 <table><tr><td>Provider</td><td>file</td></tr>
 <tr><td>BaseFolder</td><td>Base path for storing files.  Appears as ‘/’ to user</td></tr>
 <tr><td>TinyFiles</td><td>Will create tiny files with text data.  Helpful for debugging when dealing with many very large files.  Not for production.</td></tr></table>
