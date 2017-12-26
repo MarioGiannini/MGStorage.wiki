@@ -18,7 +18,7 @@ The amazons3 provider gives access to the Amazon S3 Cloud blob storage service. 
 <tr><td>container</td><td>The desired default container</td></tr></table>
 Example:
 'provider=amazons3;accountname=AKIAJVDE5G76W5GJDEMO;accountkey=wGN+B…Cz;container=mgtestcontainer'<br>
-<br>
+
 ### FTP Connections
 The ftp provider gives access to basic FTP servers.  Options are:<br>
 <table><tr><td>Provider</td><td>ftp</td></tr>
@@ -27,7 +27,7 @@ The ftp provider gives access to basic FTP servers.  Options are:<br>
 <tr><td>Server</td><td>The FTP server host name</td></tr></table>
 Example:
 'provider=ftp;Username=test;Password=password;Server=localhost';<br>
-<br>
+
 ### File Connections
 File connections allow for local storage on hard drives or shares.  It can be useful in testing code without actually performing updates and transfers against cloud services, but of course can also be used to work with files.
 The ftp provider gives access to basic FTP servers.  Options are:<br>
