@@ -1,6 +1,6 @@
 Note that methods will throw exceptions for errors.  Methods should be wrapped in try/catch blocks.
 
-**Property ConnectionString: String;**
+**Property ConnectionString: String;**<br />
 This is used to get or set the connection string to the back end. See Provider Connection Strings.
 
 **Property    Connected: Boolean;**
